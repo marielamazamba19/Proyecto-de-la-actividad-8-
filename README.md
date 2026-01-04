@@ -46,4 +46,19 @@ Este proyecto consiste en el desarrollo de un sistema básico de gestión de inv
 └── README.md
 
 
-## Estructura del proyecto
+const express = require('express');
+const db = require('./db');
+
+const app = express();
+app.use(express.json());
+
+app.get('/', (req, res) => {
+    res.send('Servidor funcionando correctamente');
+});
+
+app.listen(3000, () => {
+    console.log('Servidor ejecutándose en el puerto 3000');
+});
+
+
+
